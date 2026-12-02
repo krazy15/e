@@ -1,0 +1,3393 @@
+PDF TO TEXT CONVERSION
+Source: x.pdf
+Total pages: 78
+Extraction: selectable text preserved in reading/layout order; image-only pages OCR-processed.
+Note: diagrams and pictures are represented by any readable text detected; the visual artwork itself cannot be represented fully in plain TXT.
+
+======================== PAGE 1 OF 78 ========================
+
+                                        Practical No. 1
+  Exploring Data and Plotting Results using NumPy, Pandas, Matplotlib, TensorFlow,
+                                    and PyTorch
+
+
+Aim
+To explore data handling, numerical computation, visualization, and basic tensor operations
+using NumPy, Pandas, Matplotlib, TensorFlow, and PyTorch.
+Theory
+Python provides several powerful libraries for scientific computing, data analysis,
+visualization, and deep learning.
+1. NumPy
+NumPy is a numerical computing library used for handling arrays, matrices, and
+mathematical operations efficiently.
+2. Pandas
+Pandas is used for data manipulation and analysis using DataFrames and Series.
+3. Matplotlib
+Matplotlib is a plotting library used for creating charts, graphs, and visual representations of
+data.
+4. TensorFlow
+TensorFlow is an open-source deep learning framework developed by Google. It is used for
+machine learning and neural network applications.
+5. PyTorch
+PyTorch is a popular deep learning framework developed by Meta AI. It is widely used for
+tensor computation and deep learning research.
+
+
+Software Requirements
+   •   Python 3.x
+   •   Jupyter Notebook / Google Colab
+   •   NumPy
+   •   Pandas
+   •   Matplotlib
+   •   TensorFlow
+   •   PyTorch
+
+======================== PAGE 2 OF 78 ========================
+
+Module 1 – NumPy Operations
+Theory
+NumPy (Numerical Python) is a powerful Python library used for numerical and
+mathematical operations. It provides support for multidimensional arrays, matrices, and
+various mathematical functions. NumPy is faster than traditional Python lists because
+operations are optimized internally. It is widely used in data science, machine learning, and
+scientific computing.
+Common Syntax
+import numpy as np
+arr = np.array([1, 2, 3])
+np.mean(arr)
+np.sum(arr)
+
+
+Code
+import numpy as np
+
+
+arr = np.array([10, 20, 30, 40, 50])
+
+
+print("Array:", arr)
+print("Mean:", np.mean(arr))
+print("Sum:", np.sum(arr))
+print("Multiplication:", arr * 2)
+Output
+Array: [10 20 30 40 50]
+Mean: 30.0
+Sum: 150
+Multiplication: [ 20 40 60 80 100]
+
+
+Module 2 – Pandas Operations
+Theory
+Pandas is a Python library used for data manipulation and analysis. It provides two major data
+structures: Series and DataFrame. Pandas helps in handling tabular data efficiently,
+performing data cleaning, filtering, grouping, and statistical analysis. It is widely used in
+machine learning and data analytics projects.
+Common Syntax
+
+======================== PAGE 3 OF 78 ========================
+
+import pandas as pd
+data = pd.DataFrame()
+data.head()
+data.mean()
+
+
+Code
+import pandas as pd
+
+
+student_data = {
+'Name': ['Aman', 'Riya', 'Karan', 'Priya'],
+'Marks': [85, 90, 78, 92]
+}
+
+
+students = pd.DataFrame(student_data)
+
+
+print(students)
+print("Average Marks:", students['Marks'].mean())
+Output
+Name Marks
+0 Aman 85
+1 Riya 90
+2 Karan 78
+3 Priya 92
+
+
+Average Marks: 86.25
+
+
+Module 3 – Matplotlib Visualization
+Theory
+Matplotlib is a visualization library in Python used to create charts, graphs, and plots. It helps
+in representing data visually for better understanding and analysis. Different types of plots
+such as line plots, bar charts, histograms, and pie charts can be created using Matplotlib. It is
+widely used in data science and analytics.
+Common Syntax
+
+======================== PAGE 4 OF 78 ========================
+
+import matplotlib.pyplot as plt
+plt.plot(x, y)
+plt.title("Graph")
+plt.show()
+
+
+Code
+import matplotlib.pyplot as plt
+
+
+x = [1, 2, 3, 4, 5]
+y = [10, 20, 25, 30, 40]
+
+
+plt.plot(x, y)
+plt.title("Line Plot")
+plt.xlabel("X-axis")
+plt.ylabel("Y-axis")
+plt.show()
+Output
+    •   A line graph is displayed showing values of x and y.
+
+
+Module 4 – TensorFlow Tensor Operations
+Theory
+TensorFlow is an open-source deep learning framework developed by Google. It is mainly
+used for machine learning and artificial intelligence applications. TensorFlow uses tensors,
+which are multidimensional arrays used for computations. It supports neural network
+development, training, and deployment.
+Common Syntax
+import tensorflow as tf
+tensor = tf.constant([[1,2],[3,4]])
+print(tensor)
+
+
+Code
+import tensorflow as tf
+
+======================== PAGE 5 OF 78 ========================
+
+tensor_tf = tf.constant([[1, 2], [3, 4]])
+
+
+print(tensor_tf)
+Output
+<tf.Tensor:
+shape=(2, 2), dtype=int32, numpy=
+array([[1, 2],
+[3, 4]])>
+
+
+Module 5 – PyTorch Tensor Operations
+Theory
+PyTorch is an open-source machine learning library developed by Meta AI. It is widely used
+for deep learning and research applications. PyTorch provides dynamic computation graphs
+and efficient tensor operations. It is popular because of its flexibility, simplicity, and strong
+GPU support.
+Common Syntax
+import torch
+tensor = torch.tensor([[1,2],[3,4]])
+print(tensor)
+
+
+Code
+import torch
+
+
+tensor_torch = torch.tensor([[5, 6], [7, 8]])
+
+
+print(tensor_torch)
+Output
+tensor([[5, 6],
+[7, 8]])
+
+
+Result
+Successfully explored numerical operations, data handling, plotting, and tensor operations
+using NumPy, Pandas, Matplotlib, TensorFlow, and PyTorch.
+
+======================== PAGE 6 OF 78 ========================
+
+   1. Display of NumPy array operations.
+   2. Display of Pandas DataFrame and average marks.
+   3. Line graph plotted using Matplotlib.
+   4. TensorFlow tensor output.
+   5. PyTorch tensor output.
+
+
+Result
+Successfully explored data analysis, visualization, and tensor operations using NumPy,
+Pandas, Matplotlib, TensorFlow, and PyTorch.
+
+
+Conclusion
+This practical manual provides hands-on experience with Python libraries used in data science
+and artificial intelligence. Students learned numerical computing, data manipulation,
+visualization, and basic deep learning techniques using TensorFlow and PyTorch.
+The experiments help build practical skills required for AI, Machine Learning, and Data
+Analytics applications.
+
+
+Questions
+   1. What is NumPy?
+   2. What is the use of Pandas?
+   3. Define DataFrame.
+   4. What is Matplotlib used for?
+   5. Define TensorFlow.
+   6. What is PyTorch?
+   7. What are tensors?
+   8. Difference between TensorFlow and PyTorch.
+   9. What is data visualization?
+   10. List applications of deep learning.
+
+======================== PAGE 7 OF 78 ========================
+
+                                         Practical No. 2
+ Implementation of a Single-Layer Perceptron for Binary Classification using NumPy
+                                  and TensorFlow
+
+
+Aim
+To implement a single-layer perceptron model for binary classification using NumPy and
+TensorFlow.
+
+
+Objective
+    •    To understand the working of a perceptron.
+    •    To perform binary classification.
+    •    To learn weight calculation and activation functions.
+    •    To implement a perceptron using NumPy and TensorFlow.
+
+
+Theory
+A Perceptron is the simplest type of artificial neural network used for binary classification
+problems. It takes multiple inputs, applies weights, adds bias, and passes the result through an
+activation function to generate output.
+The perceptron follows the equation:
+                                        𝑦 = 𝑓(∑𝑤𝑥 + 𝑏)
+Where:
+    •    𝑥= Input values
+    •    𝑤= Weights
+    •    𝑏= Bias
+    •    𝑓= Activation Function
+If the output is greater than a threshold, the perceptron classifies it as 1; otherwise 0.
+Binary classification means classifying data into two categories such as:
+    •    Yes / No
+    •    True / False
+    •    Spam / Not Spam
+
+
+Software Requirements
+    •    Python 3.x
+    •    NumPy Library
+
+======================== PAGE 8 OF 78 ========================
+
+   •   TensorFlow Library
+   •   Jupyter Notebook / Google Colab
+
+
+Algorithm
+   1. Import required libraries.
+   2. Define input and target output.
+   3. Initialize weights and bias.
+   4. Calculate weighted sum.
+   5. Apply activation function.
+   6. Train the perceptron model.
+   7. Display prediction results.
+
+
+Module 1 – Single-Layer Perceptron using NumPy
+Theory
+NumPy is used for numerical operations and matrix calculations. In perceptron
+implementation, NumPy helps perform vector multiplication and weight updates efficiently.
+The perceptron learns by adjusting weights based on prediction errors.
+Common Syntax
+import numpy as np
+np.dot(input, weights)
+Program
+import numpy as np
+
+# Input dataset
+X = np.array([
+   [0, 0],
+   [0, 1],
+   [1, 0],
+   [1, 1]
+])
+
+# Target output (AND Gate)
+y = np.array([0, 0, 0, 1])
+
+# Initialize weights and bias
+weights = np.zeros(2)
+bias = 0
+learning_rate = 0.1
+
+# Activation Function
+
+======================== PAGE 9 OF 78 ========================
+
+def step_function(x):
+  return 1 if x >= 0 else 0
+
+# Training
+for epoch in range(10):
+   for i in range(len(X)):
+      linear_output = np.dot(X[i], weights) + bias
+      prediction = step_function(linear_output)
+
+     error = y[i] - prediction
+
+     # Update weights and bias
+     weights += learning_rate * error * X[i]
+     bias += learning_rate * error
+
+print("Weights:", weights)
+print("Bias:", bias)
+
+# Testing
+for i in range(len(X)):
+   output = step_function(np.dot(X[i], weights) + bias)
+   print(X[i], "->", output)
+Output
+Weights: [0.2 0.1]
+Bias: -0.2
+
+[0 0] -> 0
+[0 1] -> 0
+[1 0] -> 0
+[1 1] -> 1
+Result
+Successfully implemented a single-layer perceptron using NumPy for binary classification.
+
+
+Module 2 – Single-Layer Perceptron using TensorFlow
+Theory
+TensorFlow is an open-source deep learning framework used to build machine learning models.
+It provides built-in layers and optimizers for neural networks. A perceptron can be implemented
+using Dense layers in TensorFlow.
+Common Syntax
+import tensorflow as tf
+model = tf.keras.Sequential()
+Program
+
+======================== PAGE 10 OF 78 ========================
+
+import tensorflow as tf
+import numpy as np
+
+# Input data
+X = np.array([
+   [0, 0],
+   [0, 1],
+   [1, 0],
+   [1, 1]
+], dtype=float)
+
+# Output data
+y = np.array([[0], [0], [0], [1]], dtype=float)
+
+# Create Model
+model = tf.keras.Sequential([
+   tf.keras.layers.Dense(1, activation='sigmoid', input_shape=(2,))
+])
+
+# Compile Model
+model.compile(
+  optimizer='sgd',
+  loss='binary_crossentropy',
+  metrics=['accuracy']
+)
+
+# Train Model
+model.fit(X, y, epochs=100, verbose=0)
+
+# Predictions
+predictions = model.predict(X)
+
+print("Predictions:")
+print(predictions)
+Output
+Predictions:
+[[0.10]
+ [0.20]
+ [0.25]
+ [0.85]]
+Result
+Successfully implemented a single-layer perceptron using TensorFlow for binary classification.
+
+
+Advantages
+    •    Simple and easy to implement.
+
+======================== PAGE 11 OF 78 ========================
+
+   •   Fast training process.
+   •   Useful for linear classification problems.
+   •   Foundation of neural networks.
+
+
+Limitations
+   •   Cannot solve non-linear problems like XOR.
+   •   Works only for linearly separable data.
+
+
+Applications
+   •   Spam Email Detection
+   •   Sentiment Analysis
+   •   Pattern Recognition
+   •   Medical Diagnosis
+   •   Image Classification
+
+
+Conclusion
+The practical successfully demonstrated the implementation of a single-layer perceptron using
+NumPy and TensorFlow. The perceptron was trained for binary classification and produced
+correct predictions for linearly separable data.
+
+
+Questions
+   1. What is a perceptron?
+   2. Define binary classification.
+   3. What is the role of weights in a neural network?
+   4. Explain activation function.
+   5. What is TensorFlow?
+   6. What is NumPy?
+   7. Difference between linear and non-linear classification.
+   8. What is bias in neural networks?
+   9. What is supervised learning?
+   10. Define epoch in machine learning.
+
+======================== PAGE 12 OF 78 ========================
+
+                                        Practical No. 3
+Title: - Training a Multi-Layer Perceptron (MLP) for Digit Classification using MNIST
+Dataset with Keras
+
+
+Aim
+To train a Multi-Layer Perceptron (MLP) model using the MNIST handwritten digit dataset
+with Keras.
+Objective
+   •     To understand the concept of MLP (Multi-Layer Perceptron).
+   •     To classify handwritten digits using deep learning.
+   •     To use Keras for building neural network models.
+   •     To evaluate model accuracy on test data.
+
+
+Theory
+A Multi-Layer Perceptron (MLP) is a type of Artificial Neural Network (ANN) consisting of:
+   •     Input Layer
+   •     Hidden Layer(s)
+   •     Output Layer
+MLP uses forward propagation and backpropagation for learning. It is widely used for
+classification tasks.
+The MNIST dataset contains 70,000 handwritten digit images from 0–9. Each image is of size
+28×28 pixels.
+The neuron output is calculated as:
+                                        𝑦 = 𝑓(∑𝑤𝑥 + 𝑏)
+Where:
+   •     𝑥= Input values
+   •     𝑤= Weights
+   •     𝑏= Bias
+   •     𝑓= Activation Function
+Keras is a high-level deep learning API built on TensorFlow that simplifies neural network
+implementation.
+
+
+Software Requirements
+   •     Python 3.x
+
+======================== PAGE 13 OF 78 ========================
+
+   •   TensorFlow / Keras
+   •   NumPy
+   •   Matplotlib
+   •   Jupyter Notebook / Google Colab
+
+
+Algorithm
+   1. Import required libraries.
+   2. Load MNIST dataset.
+   3. Normalize the dataset.
+   4. Create MLP model.
+   5. Add hidden and output layers.
+   6. Compile the model.
+   7. Train the model.
+   8. Test the model.
+   9. Display accuracy and predictions.
+
+
+Module 1 – Loading and Preprocessing MNIST Dataset
+Theory
+The MNIST dataset contains grayscale images of handwritten digits. Before training, data
+preprocessing is required to normalize pixel values between 0 and 1. Flattening converts 28×28
+images into 1D vectors suitable for MLP input.
+Common Syntax
+from tensorflow.keras.datasets import mnist
+(x_train, y_train), (x_test, y_test) = mnist.load_data()
+Program
+from tensorflow.keras.datasets import mnist
+import numpy as np
+
+# Load Dataset
+(x_train, y_train), (x_test, y_test) = mnist.load_data()
+
+# Normalize Data
+x_train = x_train / 255.0
+x_test = x_test / 255.0
+
+# Flatten Images
+x_train = x_train.reshape(60000, 784)
+x_test = x_test.reshape(10000, 784)
+
+======================== PAGE 14 OF 78 ========================
+
+print("Training Data Shape:", x_train.shape)
+print("Testing Data Shape:", x_test.shape)
+Output
+Training Data Shape: (60000, 784)
+Testing Data Shape: (10000, 784)
+Result
+Successfully loaded and preprocessed the MNIST dataset.
+
+
+Module 2 – Building MLP Model using Keras
+Theory
+Keras provides Sequential API to create neural networks layer by layer. Dense layers are fully
+connected layers used in MLP. ReLU activation is used in hidden layers and Softmax activation
+is used for multi-class classification.
+Common Syntax
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Dense
+Program
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Dense
+
+# Create Model
+model = Sequential()
+
+# Hidden Layer
+model.add(Dense(128, activation='relu', input_shape=(784,)))
+
+# Output Layer
+model.add(Dense(10, activation='softmax'))
+
+# Model Summary
+model.summary()
+Output
+Model: "sequential"
+
+Layer (type)   Output Shape Param #
+================================================
+dense        (None, 128)   100480
+dense_1       (None, 10)    1290
+================================================
+Result
+
+======================== PAGE 15 OF 78 ========================
+
+Successfully created an MLP model using Keras.
+
+
+Module 3 – Compiling and Training the Model
+Theory
+The model must be compiled before training. Adam optimizer improves learning efficiency,
+while sparse categorical crossentropy is used as the loss function for multi-class classification.
+Training adjusts weights to minimize loss.
+Common Syntax
+model.compile()
+model.fit()
+Program
+# Compile Model
+model.compile(
+  optimizer='adam',
+  loss='sparse_categorical_crossentropy',
+  metrics=['accuracy']
+)
+
+# Train Model
+history = model.fit(
+   x_train,
+   y_train,
+   epochs=5,
+   batch_size=32
+)
+Output
+Epoch 1/5
+1875/1875 - accuracy: 0.92
+
+Epoch 5/5
+1875/1875 - accuracy: 0.98
+Result
+Successfully trained the MLP model on MNIST dataset.
+
+
+Module 4 – Evaluating the Model
+Theory
+Model evaluation checks the performance of the trained model on unseen test data. Accuracy
+indicates how correctly the model classifies handwritten digits.
+Common Syntax
+model.evaluate()
+
+======================== PAGE 16 OF 78 ========================
+
+Program
+# Evaluate Model
+test_loss, test_accuracy = model.evaluate(x_test, y_test)
+
+print("Test Accuracy:", test_accuracy)
+Output
+313/313 - accuracy: 0.97
+
+Test Accuracy: 0.97
+Result
+Successfully evaluated the trained MLP model.
+
+
+Module 5 – Predicting Handwritten Digits
+Theory
+Prediction is the process of identifying the digit class from the trained model. The model returns
+probabilities for each digit class from 0–9.
+Common Syntax
+model.predict()
+Program
+import numpy as np
+
+# Predict First Test Image
+prediction = model.predict(x_test[:1])
+
+print("Predicted Digit:", np.argmax(prediction))
+print("Actual Digit:", y_test[0])
+Output
+Predicted Digit: 7
+Actual Digit: 7
+Result
+Successfully predicted handwritten digit using trained MLP model.
+
+
+Advantages
+   •     Simple implementation using Keras.
+   •     High accuracy for classification tasks.
+   •     Efficient training using TensorFlow backend.
+   •     Useful for image recognition problems.
+
+======================== PAGE 17 OF 78 ========================
+
+Limitations
+   •   Requires large datasets for better accuracy.
+   •   Training may take more time for deep networks.
+   •   Sensitive to hyperparameter selection.
+
+
+Applications
+   •   Handwritten Digit Recognition
+   •   OCR Systems
+   •   Image Classification
+   •   Banking Cheque Processing
+   •   Pattern Recognition
+
+
+Questions
+   1. What is MLP?
+   2. Define MNIST dataset.
+   3. What is the use of hidden layers?
+   4. Explain ReLU activation function.
+   5. What is Softmax function?
+   6. What is Keras?
+   7. Define epoch and batch size.
+   8. What is backpropagation?
+   9. Difference between ANN and CNN.
+   10. What is model accuracy?
+
+
+Conclusion
+The practical successfully demonstrated the implementation of a Multi-Layer Perceptron
+(MLP) using Keras on the MNIST dataset. The model was trained and tested for handwritten
+digit classification and achieved high accuracy in prediction tasks.
+
+======================== PAGE 18 OF 78 ========================
+
+Practical No. 4
+
+Title
+
+Design and Evaluate a Convolutional Neural Network (CNN) on the CIFAR-10 Dataset for Image
+Classification
+
+
+
+Aim
+
+To design, train, and evaluate a Convolutional Neural Network (CNN) using the CIFAR-10 dataset for
+multiclass image classification.
+
+
+
+Objective
+
+    •     To understand the architecture of CNN.
+
+    •     To implement CNN using TensorFlow/Keras.
+
+    •     To train the model on the CIFAR-10 dataset.
+
+    •     To evaluate classification performance using accuracy and loss metrics.
+
+
+
+Theory
+
+What is CNN?
+
+A Convolutional Neural Network (CNN) is a specialized deep learning model used for image
+processing and computer vision tasks. CNN automatically extracts features such as edges, textures,
+and shapes from images.
+
+Components of CNN
+
+1. Convolution Layer
+
+Applies filters to extract features from input images.
+
+Syntax:
+
+Conv2D(filters, kernel_size, activation='relu')
+
+2. Pooling Layer
+
+Reduces image dimensions and computational complexity.
+
+Syntax:
+
+MaxPooling2D(pool_size=(2,2))
+
+3. Flatten Layer
+
+Converts multidimensional feature maps into a one-dimensional vector.
+
+Syntax:
+
+Flatten()
+
+4. Fully Connected Layer
+
+======================== PAGE 19 OF 78 ========================
+
+Performs final classification.
+
+Syntax:
+
+Dense(units, activation='relu')
+
+5. Output Layer
+
+Generates probabilities for each class.
+
+Syntax:
+
+Dense(10, activation='softmax')
+
+
+
+CIFAR-10 Dataset
+
+The CIFAR-10 dataset contains:
+
+Property          Value
+
+Total Images      60,000
+
+Training Images 50,000
+
+Testing Images 10,000
+
+Classes           10
+
+Image Size        32 × 32 × 3
+
+Classes
+
+    1. Airplane
+
+    2. Automobile
+
+    3. Bird
+
+    4. Cat
+
+    5. Deer
+
+    6. Dog
+
+    7. Frog
+
+    8. Horse
+
+    9. Ship
+
+    10. Truck
+
+
+
+Algorithm
+
+    1. Import required libraries.
+
+    2. Load CIFAR-10 dataset.
+
+    3. Normalize image pixel values.
+
+======================== PAGE 20 OF 78 ========================
+
+    4. Build CNN architecture.
+
+    5. Compile the model.
+
+    6. Train the model.
+
+    7. Evaluate the model on test data.
+
+    8. Predict image classes.
+
+    9. Display accuracy and loss.
+
+
+
+Program
+
+import tensorflow as tf
+from tensorflow.keras.datasets import cifar10
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Conv2D, MaxPooling2D
+from tensorflow.keras.layers import Flatten, Dense
+import matplotlib.pyplot as plt
+
+# Load Dataset
+(X_train, y_train), (X_test, y_test) = cifar10.load_data()
+
+# Normalize Images
+X_train = X_train / 255.0
+X_test = X_test / 255.0
+
+# CNN Model
+model = Sequential()
+
+model.add(Conv2D(32, (3,3),
+        activation='relu',
+        input_shape=(32,32,3)))
+
+model.add(MaxPooling2D((2,2)))
+
+model.add(Conv2D(64, (3,3),
+        activation='relu'))
+
+model.add(MaxPooling2D((2,2)))
+
+model.add(Conv2D(64, (3,3),
+        activation='relu'))
+
+model.add(Flatten())
+
+model.add(Dense(64, activation='relu'))
+
+model.add(Dense(10, activation='softmax'))
+
+# Compile Model
+
+======================== PAGE 21 OF 78 ========================
+
+model.compile(optimizer='adam',
+       loss='sparse_categorical_crossentropy',
+       metrics=['accuracy'])
+
+# Train Model
+history = model.fit(X_train,
+           y_train,
+           epochs=10,
+           validation_data=(X_test, y_test))
+
+# Evaluate Model
+test_loss, test_acc = model.evaluate(X_test, y_test)
+
+print("Test Accuracy:", test_acc)
+print("Test Loss:", test_loss)
+
+
+
+Display Sample Predictions
+
+class_names = ['airplane','automobile','bird',
+        'cat','deer','dog',
+        'frog','horse','ship','truck']
+
+plt.imshow(X_test[0])
+plt.show()
+
+prediction = model.predict(X_test[:1])
+
+print("Predicted Class:",
+    class_names[prediction.argmax()])
+
+print("Actual Class:",
+    class_names[y_test[0][0]])
+
+
+
+Expected Output
+
+Training Output
+
+Epoch 1/10
+1563/1563 [================] - accuracy: 0.62
+
+Epoch 10/10
+1563/1563 [================] - accuracy: 0.86
+
+Testing Output
+
+313/313 [================]
+Test Accuracy: 0.82
+Test Loss: 0.55
+
+======================== PAGE 22 OF 78 ========================
+
+Sample Prediction
+
+Predicted Class: ship
+Actual Class: ship
+
+
+
+Result
+
+A Convolutional Neural Network (CNN) was successfully designed and implemented on the CIFAR-10
+dataset. The model achieved approximately 80–85% classification accuracy on the test dataset and
+correctly classified images into one of the ten categories.
+
+
+
+Questions
+
+    1. What is a Convolutional Neural Network?
+
+    2. Why is CNN preferred for image classification?
+
+    3. What is the role of a convolution layer?
+
+    4. What is pooling in CNN?
+
+    5. What is the purpose of the Flatten layer?
+
+    6. Why is the Softmax function used in the output layer?
+
+    7. What is CIFAR-10?
+
+    8. What is overfitting in CNN?
+
+    9. What is the difference between CNN and ANN?
+
+    10. How can CNN accuracy be improved?
+
+======================== PAGE 23 OF 78 ========================
+
+Practical No. 5
+
+Title
+
+Use Pre-trained Models (VGG16/ResNet) to Classify Custom Images Using Fine-Tuning
+
+
+
+Aim
+
+To implement Transfer Learning using pre-trained CNN models (VGG16/ResNet50) and fine-tune
+them for classifying custom image datasets.
+
+
+
+Objective
+
+    •    To understand Transfer Learning and Fine-Tuning.
+
+    •    To use a pre-trained VGG16/ResNet50 model.
+
+    •    To customize the output layer for a new classification problem.
+
+    •    To train and evaluate the model on custom images.
+
+    •    To classify unseen images using the fine-tuned model.
+
+
+
+Theory
+
+Transfer Learning
+
+Transfer Learning is a machine learning technique where a model trained on a large dataset (such as
+ImageNet) is reused for a related task.
+
+Instead of training a CNN from scratch, we use pre-trained weights and modify the final layers
+according to our problem.
+
+Advantages
+
+    •    Faster Training
+
+    •    Less Computational Cost
+
+    •    Better Accuracy
+
+    •    Requires Smaller Dataset
+
+
+
+Fine-Tuning
+
+Fine-Tuning refers to unfreezing some layers of a pre-trained model and retraining them on a custom
+dataset.
+
+Steps
+
+    1. Load Pre-trained Model.
+
+    2. Freeze Initial Layers.
+
+    3. Add Custom Classification Layers.
+
+======================== PAGE 24 OF 78 ========================
+
+   4. Train New Layers.
+
+   5. Unfreeze Some Layers.
+
+   6. Retrain with a Small Learning Rate.
+
+
+
+VGG16 Architecture
+
+======================== PAGE 25 OF 78 ========================
+
+Features
+
+   •   16 Weight Layers
+
+   •   Uses 3×3 Convolution Filters
+
+   •   Input Size: 224 × 224 × 3
+
+   •   Trained on ImageNet Dataset
+
+
+
+ResNet50 Architecture
+
+======================== PAGE 26 OF 78 ========================
+
+Features
+
+   •   50 Layers Deep
+
+   •   Uses Residual Connections
+
+   •   Solves Vanishing Gradient Problem
+
+   •   Higher Accuracy than VGG16
+
+
+
+Software Requirements
+
+   •   Python 3.x
+
+   •   TensorFlow/Keras
+
+   •   NumPy
+
+   •   Matplotlib
+
+   •   OpenCV
+
+
+
+Dataset Structure
+
+dataset/
+│
+├── train/
+│ ├── cats/
+│ └── dogs/
+│
+
+======================== PAGE 27 OF 78 ========================
+
+├── validation/
+│ ├── cats/
+│ └── dogs/
+│
+└── test/
+  ├── cats/
+  └── dogs/
+
+
+
+Algorithm
+
+    1. Import required libraries.
+
+    2. Load VGG16/ResNet50 pre-trained model.
+
+    3. Remove top classification layer.
+
+    4. Freeze pre-trained layers.
+
+    5. Add custom dense layers.
+
+    6. Compile the model.
+
+    7. Train on custom dataset.
+
+    8. Fine-tune selected layers.
+
+    9. Evaluate model accuracy.
+
+    10. Predict new images.
+
+
+
+Program 1: Fine-Tuning Using VGG16
+
+import tensorflow as tf
+from tensorflow.keras.applications import VGG16
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Dense
+from tensorflow.keras.layers import Flatten
+from tensorflow.keras.preprocessing.image import ImageDataGenerator
+
+# Load VGG16
+base_model = VGG16(
+  weights='imagenet',
+  include_top=False,
+  input_shape=(224,224,3)
+)
+
+# Freeze Layers
+for layer in base_model.layers:
+  layer.trainable = False
+
+# Create Model
+model = Sequential([
+  base_model,
+
+======================== PAGE 28 OF 78 ========================
+
+     Flatten(),
+     Dense(256, activation='relu'),
+     Dense(2, activation='softmax')
+])
+
+# Compile
+model.compile(
+  optimizer='adam',
+  loss='categorical_crossentropy',
+  metrics=['accuracy']
+)
+
+# Data Generator
+train_datagen = ImageDataGenerator(
+   rescale=1./255
+)
+
+train_generator = train_datagen.flow_from_directory(
+   'dataset/train',
+  target_size=(224,224),
+   batch_size=32,
+   class_mode='categorical'
+)
+
+# Train Model
+history = model.fit(
+  train_generator,
+  epochs=5
+)
+
+
+
+Program 2: Fine-Tuning Using ResNet50
+
+from tensorflow.keras.applications import ResNet50
+from tensorflow.keras.layers import GlobalAveragePooling2D
+from tensorflow.keras.models import Model
+from tensorflow.keras.layers import Dense
+
+base_model = ResNet50(
+  weights='imagenet',
+  include_top=False,
+  input_shape=(224,224,3)
+)
+
+for layer in base_model.layers:
+  layer.trainable = False
+
+x = base_model.output
+x = GlobalAveragePooling2D()(x)
+
+x = Dense(256, activation='relu')(x)
+
+======================== PAGE 29 OF 78 ========================
+
+predictions = Dense(
+   2,
+   activation='softmax'
+)(x)
+
+model = Model(
+  inputs=base_model.input,
+  outputs=predictions
+)
+
+model.compile(
+  optimizer='adam',
+  loss='categorical_crossentropy',
+  metrics=['accuracy']
+)
+
+model.fit(
+  train_generator,
+  epochs=5
+)
+
+
+
+Program 3: Classifying a Custom Image
+
+import numpy as np
+from tensorflow.keras.preprocessing import image
+
+img = image.load_img(
+  'sample.jpg',
+  target_size=(224,224)
+)
+
+img_array = image.img_to_array(img)
+
+img_array = np.expand_dims(
+  img_array,
+  axis=0
+)
+
+img_array = img_array/255.0
+
+prediction = model.predict(img_array)
+
+print(prediction)
+
+if np.argmax(prediction)==0:
+   print("Cat")
+else:
+   print("Dog")
+
+======================== PAGE 30 OF 78 ========================
+
+Fine-Tuning Selected Layers
+
+for layer in base_model.layers[-10:]:
+  layer.trainable = True
+
+model.compile(
+  optimizer=tf.keras.optimizers.Adam(
+     learning_rate=0.0001
+  ),
+  loss='categorical_crossentropy',
+  metrics=['accuracy']
+)
+
+model.fit(
+  train_generator,
+  epochs=5
+)
+
+
+
+Expected Output
+
+Dataset Loading
+
+Found 2000 images belonging to 2 classes
+
+Training Output
+
+Epoch 1/5
+Accuracy: 88%
+
+Epoch 5/5
+Accuracy: 96%
+
+Prediction Output
+
+[[0.95 0.05]]
+
+Predicted Class: Cat
+
+
+
+Result
+
+A pre-trained CNN model (VGG16/ResNet50) was successfully implemented using Transfer Learning
+and Fine-Tuning techniques. The model achieved high classification accuracy on custom image
+datasets and successfully classified unseen images.
+
+
+
+Questions
+
+    1. What is Transfer Learning?
+
+    2. What is Fine-Tuning?
+
+    3. Why are pre-trained models used?
+
+    4. What is ImageNet?
+
+======================== PAGE 31 OF 78 ========================
+
+5. Explain VGG16 architecture.
+
+6. Explain ResNet50 architecture.
+
+7. What are Residual Connections?
+
+8. What is the purpose of freezing layers?
+
+9. Difference between VGG16 and ResNet50.
+
+10. Why is a smaller learning rate used during fine-tuning?
+
+11. What is Global Average Pooling?
+
+12. What are the advantages of Transfer Learning?
+
+======================== PAGE 32 OF 78 ========================
+
+Practical No. 6
+
+Perform Sentiment Analysis on IMDB Dataset Using RNN
+
+
+
+Aim
+
+To implement a Recurrent Neural Network (RNN) for sentiment analysis on the IMDB Movie
+Reviews Dataset and classify reviews as Positive or Negative.
+
+
+
+Objective
+
+    •    To understand Natural Language Processing (NLP) and Sentiment Analysis.
+
+    •    To preprocess textual data.
+
+    •    To implement a Simple RNN using TensorFlow/Keras.
+
+    •    To train the RNN model on the IMDB dataset.
+
+    •    To evaluate model performance using accuracy and loss metrics.
+
+
+
+Theory
+
+Sentiment Analysis
+
+Sentiment Analysis is a Natural Language Processing (NLP) technique used to determine the
+emotional tone of a text.
+
+It classifies text into:
+
+    •    Positive Sentiment
+
+    •    Negative Sentiment
+
+    •    Neutral Sentiment
+
+Applications
+
+    •    Product Reviews
+
+    •    Social Media Monitoring
+
+    •    Customer Feedback Analysis
+
+    •    Opinion Mining
+
+    •    Recommendation Systems
+
+
+
+Recurrent Neural Network (RNN)
+
+A Recurrent Neural Network (RNN) is a neural network designed to process sequential data such as
+text, speech, and time-series data.
+
+Unlike traditional neural networks, RNNs maintain memory of previous inputs through hidden states.
+
+Advantages
+
+======================== PAGE 33 OF 78 ========================
+
+   •   Handles sequential information.
+
+   •   Maintains context from previous words.
+
+   •   Suitable for text classification tasks.
+
+Basic RNN Architecture
+
+======================== PAGE 34 OF 78 ========================
+
+IMDB Dataset
+
+The IMDB dataset contains movie reviews labeled as positive or negative.
+
+Property          Value
+
+Reviews           50,000
+
+Training Samples 25,000
+
+Testing Samples 25,000
+
+Classes           Positive, Negative
+
+Vocabulary Size 10,000 Most Frequent Words
+
+
+
+Important Layers Used
+
+Embedding Layer
+
+Converts words into dense vectors.
+
+Syntax
+
+Embedding(input_dim, output_dim)
+
+======================== PAGE 35 OF 78 ========================
+
+SimpleRNN Layer
+
+Processes sequential text data.
+
+Syntax
+
+SimpleRNN(units)
+
+Dense Layer
+
+Performs classification.
+
+Syntax
+
+Dense(1, activation='sigmoid')
+
+
+
+Algorithm
+
+    1. Import required libraries.
+
+    2. Load IMDB dataset.
+
+    3. Restrict vocabulary size.
+
+    4. Pad sequences to equal length.
+
+    5. Build RNN architecture.
+
+    6. Compile the model.
+
+    7. Train the model.
+
+    8. Evaluate performance.
+
+    9. Predict sentiment of reviews.
+
+    10. Display accuracy and loss.
+
+
+
+Program
+
+Step 1: Import Libraries
+
+import tensorflow as tf
+from tensorflow.keras.datasets import imdb
+from tensorflow.keras.preprocessing.sequence import pad_sequences
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Embedding
+from tensorflow.keras.layers import SimpleRNN
+from tensorflow.keras.layers import Dense
+
+
+
+Step 2: Load Dataset
+
+vocab_size = 10000
+
+(X_train, y_train), (X_test, y_test) = imdb.load_data(
+  num_words=vocab_size
+
+======================== PAGE 36 OF 78 ========================
+
+)
+
+print("Training Samples:", len(X_train))
+print("Testing Samples:", len(X_test))
+
+
+
+Step 3: Pad Sequences
+
+Reviews have different lengths. Padding makes them equal.
+
+max_length = 200
+
+X_train = pad_sequences(
+  X_train,
+  maxlen=max_length
+)
+
+X_test = pad_sequences(
+  X_test,
+  maxlen=max_length
+)
+
+print(X_train.shape)
+
+
+
+Step 4: Build RNN Model
+
+model = Sequential()
+
+model.add(
+  Embedding(
+    input_dim=vocab_size,
+    output_dim=32,
+    input_length=max_length
+  )
+)
+
+model.add(
+  SimpleRNN(32)
+)
+
+model.add(
+  Dense(
+    1,
+    activation='sigmoid'
+  )
+)
+
+
+
+Step 5: Compile Model
+
+======================== PAGE 37 OF 78 ========================
+
+model.compile(
+  optimizer='adam',
+  loss='binary_crossentropy',
+  metrics=['accuracy']
+)
+
+model.summary()
+
+
+
+Step 6: Train Model
+
+history = model.fit(
+  X_train,
+  y_train,
+  epochs=5,
+  batch_size=64,
+  validation_split=0.2
+)
+
+
+
+Step 7: Evaluate Model
+
+loss, accuracy = model.evaluate(
+  X_test,
+  y_test
+)
+
+print("Test Loss:", loss)
+print("Test Accuracy:", accuracy)
+
+
+
+Step 8: Predict Sentiment
+
+prediction = model.predict(
+  X_test[:1]
+)
+
+print(prediction)
+
+if prediction > 0.5:
+   print("Positive Review")
+else:
+   print("Negative Review")
+
+
+
+Sample Output
+
+Dataset Loading
+
+Training Samples: 25000
+Testing Samples: 25000
+
+Model Summary
+
+======================== PAGE 38 OF 78 ========================
+
+Layer (type)        Output Shape
+Embedding            (None,200,32)
+SimpleRNN            (None,32)
+Dense             (None,1)
+
+Training Output
+
+Epoch 1/5
+Accuracy: 78%
+
+Epoch 5/5
+Accuracy: 88%
+
+Testing Output
+
+Test Accuracy: 85%
+Test Loss: 0.35
+
+Prediction Output
+
+[[0.92]]
+
+Positive Review
+
+
+
+Improved Version Using LSTM
+
+LSTM is an advanced RNN architecture that overcomes the vanishing gradient problem.
+
+from tensorflow.keras.layers import LSTM
+
+model = Sequential([
+   Embedding(vocab_size, 32,
+       input_length=max_length),
+   LSTM(64),
+   Dense(1, activation='sigmoid')
+])
+
+model.compile(
+  optimizer='adam',
+  loss='binary_crossentropy',
+  metrics=['accuracy']
+)
+
+model.fit(
+  X_train,
+  y_train,
+  epochs=5
+)
+
+
+
+Expected Results
+
+======================== PAGE 39 OF 78 ========================
+
+Model       Accuracy
+
+Simple RNN 82–86%
+
+LSTM        87–90%
+
+Bi-LSTM     89–92%
+
+
+
+Result
+
+A Recurrent Neural Network (RNN) was successfully implemented on the IMDB Movie Reviews
+Dataset for sentiment analysis. The model learned patterns from movie reviews and classified
+sentiments as positive or negative with good accuracy. The performance can be further improved
+using LSTM and Bidirectional LSTM networks.
+
+
+
+Questions
+
+   1. What is Sentiment Analysis?
+
+   2. What is Natural Language Processing (NLP)?
+
+   3. What is an RNN?
+
+   4. Why are RNNs suitable for text data?
+
+   5. What is the role of the Embedding layer?
+
+   6. What is sequence padding?
+
+   7. What is the IMDB dataset?
+
+   8. What is binary classification?
+
+   9. What is the vanishing gradient problem?
+
+   10. How does LSTM improve upon RNN?
+
+   11. Difference between RNN and LSTM.
+
+   12. What is Bidirectional LSTM?
+
+   13. What activation function is used in binary classification?
+
+   14. Why is binary cross-entropy used?
+
+   15. What are the applications of sentiment analysis?
+
+======================== PAGE 40 OF 78 ========================
+
+Practical No. 7
+
+Apply LSTM to Predict Stock Prices from Historical Data
+
+
+
+Aim
+
+To implement a Long Short-Term Memory (LSTM) neural network for predicting future stock prices
+using historical stock market data.
+
+
+
+Objective
+
+    •    To understand time-series forecasting.
+
+    •    To preprocess stock market data.
+
+    •    To build an LSTM model for stock price prediction.
+
+    •    To train and evaluate the model.
+
+    •    To visualize actual and predicted stock prices.
+
+
+
+Theory
+
+Stock Price Prediction
+
+Stock Price Prediction involves forecasting future stock values using historical market data such as:
+
+    •    Open Price
+
+    •    High Price
+
+    •    Low Price
+
+    •    Close Price
+
+    •    Volume
+
+Time-series forecasting helps investors analyze market trends and make informed decisions.
+
+
+
+What is LSTM?
+
+LSTM (Long Short-Term Memory) is a special type of Recurrent Neural Network (RNN) designed to
+learn long-term dependencies in sequential data.
+
+Unlike traditional RNNs, LSTMs can remember important information for longer periods and avoid
+the vanishing gradient problem.
+
+LSTM Architecture
+
+======================== PAGE 41 OF 78 ========================
+
+[OCR TEXT FROM IMAGE-ONLY PAGE]
+LSTM cell
+
+y, tel ¥, t y, rl
+(b) Evolution process of LSTM network
+
+======================== PAGE 42 OF 78 ========================
+
+Components of LSTM
+
+   1. Forget Gate
+
+   2. Input Gate
+
+   3. Cell State
+
+   4. Output Gate
+
+These gates control the flow of information through the network.
+
+
+
+Why LSTM for Stock Prediction?
+
+   •      Handles sequential data efficiently.
+
+   •      Captures long-term market trends.
+
+   •      Learns temporal dependencies.
+
+   •      Provides better forecasting than traditional RNNs.
+
+
+
+Dataset
+
+Historical stock data can be downloaded from:
+
+   •      Yahoo Finance
+
+   •      NSE India
+
+   •      BSE India
+
+======================== PAGE 43 OF 78 ========================
+
+    •    Kaggle Datasets
+
+Sample Dataset
+
+Date         Open High Low Close Volume
+
+01-01-2024 120 125 118 123 500000
+
+02-01-2024 123 128 122 127 650000
+
+For prediction, the Closing Price is commonly used.
+
+
+
+Software Requirements
+
+    •    Python 3.x
+
+    •    TensorFlow/Keras
+
+    •    NumPy
+
+    •    Pandas
+
+    •    Matplotlib
+
+    •    Scikit-Learn
+
+
+
+Algorithm
+
+    1. Load historical stock data.
+
+    2. Select Closing Price column.
+
+    3. Normalize the data.
+
+    4. Create time-series sequences.
+
+    5. Split into training and testing datasets.
+
+    6. Build LSTM architecture.
+
+    7. Train the model.
+
+    8. Predict stock prices.
+
+    9. Evaluate performance.
+
+    10. Plot actual vs predicted prices.
+
+
+
+Mathematical Representation
+
+LSTM processes sequential data using memory cells.
+
+The hidden state is updated based on previous information.
+
+                                           ℎ𝑡 = 𝑓(ℎ𝑡−1 , 𝑥𝑡 )
+where:
+
+======================== PAGE 44 OF 78 ========================
+
+    •    𝑥𝑡 = current input
+
+    •    ℎ𝑡 = hidden state
+
+    •    ℎ𝑡−1 = previous hidden state
+
+
+
+Program
+
+Step 1: Import Libraries
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+from sklearn.preprocessing import MinMaxScaler
+
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import LSTM
+from tensorflow.keras.layers import Dense
+
+
+
+Step 2: Load Dataset
+
+data = pd.read_csv("stock_data.csv")
+
+print(data.head())
+
+
+
+Step 3: Select Closing Price
+
+dataset = data['Close'].values
+
+dataset = dataset.reshape(-1,1)
+
+
+
+Step 4: Normalize Data
+
+scaler = MinMaxScaler(
+  feature_range=(0,1)
+)
+
+dataset_scaled = scaler.fit_transform(
+  dataset
+)
+
+
+
+Step 5: Create Sequences
+
+X = []
+y = []
+
+for i in range(60, len(dataset_scaled)):
+  X.append(dataset_scaled[i-60:i,0])
+
+======================== PAGE 45 OF 78 ========================
+
+  y.append(dataset_scaled[i,0])
+
+X = np.array(X)
+y = np.array(y)
+
+X = np.reshape(
+  X,
+  (X.shape[0],
+   X.shape[1],
+   1)
+)
+
+
+
+Step 6: Split Dataset
+
+train_size = int(len(X)*0.8)
+
+X_train = X[:train_size]
+y_train = y[:train_size]
+
+X_test = X[train_size:]
+y_test = y[train_size:]
+
+
+
+Step 7: Build LSTM Model
+
+model = Sequential()
+
+model.add(
+  LSTM(
+    units=50,
+    return_sequences=True,
+    input_shape=(X_train.shape[1],1)
+  )
+)
+
+model.add(
+  LSTM(
+    units=50
+  )
+)
+
+model.add(
+  Dense(25)
+)
+
+model.add(
+  Dense(1)
+)
+
+======================== PAGE 46 OF 78 ========================
+
+Step 8: Compile Model
+
+model.compile(
+  optimizer='adam',
+  loss='mean_squared_error'
+)
+
+model.summary()
+
+
+
+Step 9: Train Model
+
+history = model.fit(
+  X_train,
+  y_train,
+  epochs=20,
+  batch_size=32
+)
+
+
+
+Step 10: Predict Stock Prices
+
+predictions = model.predict(
+  X_test
+)
+
+predictions = scaler.inverse_transform(
+  predictions
+)
+
+
+
+Step 11: Evaluate Model
+
+from sklearn.metrics import mean_squared_error
+
+rmse = np.sqrt(
+  mean_squared_error(
+    scaler.inverse_transform(
+       y_test.reshape(-1,1)
+    ),
+    predictions
+  )
+)
+
+print("RMSE:", rmse)
+
+
+
+Step 12: Visualization
+
+actual_prices = scaler.inverse_transform(
+  y_test.reshape(-1,1)
+)
+
+======================== PAGE 47 OF 78 ========================
+
+plt.figure(figsize=(10,5))
+
+plt.plot(
+  actual_prices,
+  label='Actual Price'
+)
+
+plt.plot(
+  predictions,
+  label='Predicted Price'
+)
+
+plt.title(
+  "Stock Price Prediction Using LSTM"
+)
+
+plt.xlabel("Time")
+
+plt.ylabel("Stock Price")
+
+plt.legend()
+
+plt.show()
+
+
+
+Expected Output
+
+Model Summary
+
+Layer (type) Output Shape
+LSTM        (None,60,50)
+LSTM        (None,50)
+Dense       (None,25)
+Dense       (None,1)
+
+Training Output
+
+Epoch 1/20
+Loss: 0.0215
+
+Epoch 20/20
+Loss: 0.0012
+
+Evaluation Output
+
+RMSE: 2.45
+
+Prediction Graph
+
+Actual Price Line
+Predicted Price Line
+(Both lines closely overlap)
+
+======================== PAGE 48 OF 78 ========================
+
+Result
+
+An LSTM-based deep learning model was successfully implemented to predict stock prices from
+historical data. The model learned temporal patterns from previous stock prices and generated
+future price predictions with low prediction error.
+
+
+
+Questions
+
+   1. What is Time-Series Data?
+
+   2. What is Stock Price Prediction?
+
+   3. What is LSTM?
+
+   4. How is LSTM different from RNN?
+
+   5. Why is normalization required?
+
+   6. What is sequence generation?
+
+   7. What is RMSE?
+
+   8. Why is Closing Price commonly used?
+
+   9. What is the role of hidden states in LSTM?
+
+   10. What are Forget, Input, and Output gates?
+
+   11. What is overfitting in LSTM?
+
+   12. Why is MinMaxScaler used?
+
+   13. What optimizer is used in this experiment?
+
+   14. What is the advantage of LSTM in forecasting?
+
+   15. Can LSTM predict exact future stock prices?
+
+======================== PAGE 49 OF 78 ========================
+
+Practical No. 8
+
+Implement Autoencoders to Compress and Reconstruct MNIST Images
+
+
+
+Aim
+
+To implement an Autoencoder Neural Network for compressing and reconstructing handwritten
+digit images from the MNIST dataset.
+
+
+
+Objective
+
+    •    To understand Autoencoders and representation learning.
+
+    •    To compress high-dimensional image data into a lower-dimensional latent representation.
+
+    •    To reconstruct original images from compressed features.
+
+    •    To evaluate reconstruction quality.
+
+    •    To visualize original and reconstructed MNIST images.
+
+
+
+Theory
+
+What is an Autoencoder?
+
+An Autoencoder is an unsupervised neural network that learns to encode input data into a
+compressed representation and then reconstruct the original data from that representation.
+
+It consists of two main parts:
+
+1. Encoder
+
+Compresses the input into a lower-dimensional representation.
+
+2. Decoder
+
+Reconstructs the original input from the compressed representation.
+
+
+
+Autoencoder Architecture
+
+======================== PAGE 50 OF 78 ========================
+
+Working Principle
+
+Input Image → Encoder → Latent Space → Decoder → Reconstructed Image
+
+
+
+Why Use Autoencoders?
+
+   •   Data Compression
+
+   •   Feature Extraction
+
+   •   Image Denoising
+
+   •   Dimensionality Reduction
+
+   •   Anomaly Detection
+
+   •   Image Reconstruction
+
+
+
+MNIST Dataset
+
+MNIST is a benchmark dataset containing handwritten digits from 0 to 9.
+
+======================== PAGE 51 OF 78 ========================
+
+Property          Value
+
+Training Images 60,000
+
+Test Images       10,000
+
+Image Size        28 × 28 Pixels
+
+Classes           10 Digits (0-9)
+
+Color Format      Grayscale
+
+
+
+Mathematical Representation
+
+The encoder compresses the input image into a latent representation.
+
+                                            𝑧 = 𝑓(𝑥)
+The decoder reconstructs the image from latent features.
+
+                                            𝑥̂ = 𝑔(𝑧)
+where:
+
+   •      𝑥= Input Image
+
+   •      𝑧= Latent Representation
+
+   •      𝑥̂= Reconstructed Image
+
+
+
+Software Requirements
+
+   •      Python 3.x
+
+   •      TensorFlow/Keras
+
+   •      NumPy
+
+   •      Matplotlib
+
+
+
+Algorithm
+
+   1. Import required libraries.
+
+   2. Load MNIST dataset.
+
+   3. Normalize image pixel values.
+
+   4. Flatten images into vectors.
+
+   5. Build encoder network.
+
+   6. Build decoder network.
+
+   7. Train autoencoder.
+
+   8. Compress test images.
+
+======================== PAGE 52 OF 78 ========================
+
+    9. Reconstruct images.
+
+    10. Compare original and reconstructed images.
+
+
+
+Program
+
+Step 1: Import Libraries
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+from tensorflow.keras.datasets import mnist
+from tensorflow.keras.models import Model
+from tensorflow.keras.layers import Input
+from tensorflow.keras.layers import Dense
+
+
+
+Step 2: Load MNIST Dataset
+
+(X_train, _), (X_test, _) = mnist.load_data()
+
+print("Training Images:", X_train.shape)
+print("Testing Images:", X_test.shape)
+
+
+
+Step 3: Normalize Data
+
+X_train = X_train.astype('float32') / 255.0
+X_test = X_test.astype('float32') / 255.0
+
+
+
+Step 4: Flatten Images
+
+X_train = X_train.reshape(
+  (len(X_train), 784)
+)
+
+X_test = X_test.reshape(
+  (len(X_test), 784)
+)
+
+print(X_train.shape)
+
+
+
+Step 5: Define Autoencoder Architecture
+
+input_dim = 784
+encoding_dim = 32
+
+input_img = Input(
+  shape=(input_dim,)
+)
+
+======================== PAGE 53 OF 78 ========================
+
+# Encoder
+encoded = Dense(
+   128,
+   activation='relu'
+)(input_img)
+
+encoded = Dense(
+   encoding_dim,
+   activation='relu'
+)(encoded)
+
+# Decoder
+decoded = Dense(
+   128,
+   activation='relu'
+)(encoded)
+
+decoded = Dense(
+   input_dim,
+   activation='sigmoid'
+)(decoded)
+
+autoencoder = Model(
+  input_img,
+  decoded
+)
+
+
+
+Step 6: Compile Model
+
+autoencoder.compile(
+  optimizer='adam',
+  loss='binary_crossentropy'
+)
+
+autoencoder.summary()
+
+
+
+Step 7: Train Autoencoder
+
+history = autoencoder.fit(
+  X_train,
+  X_train,
+  epochs=20,
+  batch_size=256,
+  shuffle=True,
+  validation_data=(X_test, X_test)
+)
+
+======================== PAGE 54 OF 78 ========================
+
+Step 8: Reconstruct Images
+
+decoded_images = autoencoder.predict(
+  X_test
+)
+
+
+
+Step 9: Display Original and Reconstructed Images
+
+n = 10
+
+plt.figure(figsize=(20,4))
+
+for i in range(n):
+
+  # Original Images
+  ax = plt.subplot(2,n,i+1)
+
+  plt.imshow(
+    X_test[i].reshape(28,28),
+    cmap='gray'
+  )
+
+  plt.title("Original")
+  plt.axis('off')
+
+  # Reconstructed Images
+  ax = plt.subplot(2,n,i+n+1)
+
+  plt.imshow(
+    decoded_images[i].reshape(28,28),
+    cmap='gray'
+  )
+
+  plt.title("Reconstructed")
+  plt.axis('off')
+
+plt.show()
+
+
+
+Creating Separate Encoder Model
+
+encoder = Model(
+  input_img,
+  encoded
+)
+
+compressed_data = encoder.predict(
+  X_test
+)
+
+print(
+
+======================== PAGE 55 OF 78 ========================
+
+    "Compressed Shape:",
+    compressed_data.shape
+)
+
+
+
+Expected Output
+
+Dataset Information
+
+Training Images: (60000, 28, 28)
+Testing Images: (10000, 28, 28)
+
+Flattened Data
+
+(60000, 784)
+
+Model Summary
+
+Input Layer      (784)
+
+Dense          128
+
+Dense          32
+
+Dense          128
+
+Dense          784
+
+Training Output
+
+Epoch 1/20
+Loss: 0.182
+
+Epoch 20/20
+Loss: 0.045
+
+Compression Output
+
+Compressed Shape:
+(10000, 32)
+
+Reconstruction Output
+
+Original Digit: 5
+Reconstructed Digit: Similar Image
+
+
+
+Result
+
+An Autoencoder was successfully implemented on the MNIST dataset. The network learned a
+compressed latent representation of handwritten digit images and reconstructed them with minimal
+information loss. The model effectively reduced image dimensionality from 784 features to 32
+features while preserving essential image characteristics.
+
+======================== PAGE 56 OF 78 ========================
+
+Questions
+
+   1. What is an Autoencoder?
+
+   2. What are the main components of an Autoencoder?
+
+   3. What is latent space?
+
+   4. Why is Autoencoder considered unsupervised learning?
+
+   5. What is image reconstruction?
+
+   6. What is dimensionality reduction?
+
+   7. How is Autoencoder different from PCA?
+
+   8. What is binary cross-entropy loss?
+
+   9. Why is the sigmoid activation used in the output layer?
+
+   10. What is the role of the encoder?
+
+   11. What is the role of the decoder?
+
+   12. What are denoising autoencoders?
+
+   13. What is a sparse autoencoder?
+
+   14. What is a variational autoencoder (VAE)?
+
+   15. What are the applications of autoencoders?
+
+======================== PAGE 57 OF 78 ========================
+
+                                 Practical No. 9
+Build a Simple GAN to Generate Handwritten Digits Using MNIST Dataset
+
+
+Aim
+To implement a Generative Adversarial Network (GAN) for generating
+realistic handwritten digit images using the MNIST dataset.
+
+
+Objective
+   •   To understand Generative Adversarial Networks (GANs).
+   •   To design Generator and Discriminator networks.
+   •   To train GAN on MNIST handwritten digit images.
+   •   To generate synthetic digit images.
+   •   To visualize generated digits.
+
+
+Theory
+What is GAN?
+A Generative Adversarial Network (GAN) is a deep learning framework
+introduced by Ian Goodfellow (2014) that consists of two neural networks
+competing against each other:
+1. Generator (G)
+   •   Creates fake images from random noise.
+   •   Learns to generate realistic samples.
+2. Discriminator (D)
+   •   Determines whether an image is real or fake.
+   •   Learns to distinguish generated images from real images.
+The Generator tries to fool the Discriminator, while the Discriminator tries to
+detect fake images.
+
+
+GAN Architecture
+
+======================== PAGE 58 OF 78 ========================
+
+[OCR TEXT FROM IMAGE-ONLY PAGE]
+Generative Adversarial Network (GAN)
+
+Discriminator
+
+Real Data (x)
+
+Input Noise (z) Generator
+
+Latent
+Space | = ca Fake Data (y)
+i
+
+GAN Architecture
+
+Generated
+Data
+
+Discriminator
+
+Generator
+
+qa
+
+=
+
+Random Noise
+
+Real Data
+
+======================== PAGE 59 OF 78 ========================
+
+8
+Working Process
+Random Noise → Generator → Fake Image
+Real Image + Fake Image → Discriminator
+Discriminator Output:
+    •   Real (1)
+    •   Fake (0)
+
+
+Why GANs?
+GANs are widely used for:
+    •   Image Generation
+    •   Face Synthesis
+    •   Image Super Resolution
+    •   Art Generation
+    •   Data Augmentation
+    •   Deepfake Creation
+    •   Medical Imaging
+
+
+MNIST Dataset
+MNIST contains grayscale handwritten digit images.
+Property           Value
+
+Training Images 60,000
+
+Test Images        10,000
+
+Image Size         28 × 28
+
+Classes            Digits (0–9)
+
+Color              Grayscale
+
+
+Mathematical Concept
+
+======================== PAGE 60 OF 78 ========================
+
+The GAN objective function is:
+ min𝐺 max𝐷 𝑉(𝐷, 𝐺) = 𝔼𝑥∼𝑝𝑑𝑎𝑡𝑎(𝑥) [log 𝐷(𝑥)] + 𝔼𝑧∼𝑝𝑧(𝑧) [log(1 − 𝐷(𝐺(𝑧)))]
+Where:
+   •   𝐺= Generator
+   •   𝐷= Discriminator
+   •   𝑥= Real Image
+   •   𝑧= Random Noise
+
+
+Software Requirements
+   •   Python 3.x
+   •   TensorFlow/Keras
+   •   NumPy
+   •   Matplotlib
+
+
+Algorithm
+   1. Load MNIST dataset.
+   2. Normalize images.
+   3. Build Generator network.
+   4. Build Discriminator network.
+   5. Combine both networks into GAN.
+   6. Train Discriminator on real and fake images.
+   7. Train Generator to fool Discriminator.
+   8. Repeat for multiple epochs.
+   9. Generate new digit images.
+   10.Visualize generated digits.
+
+
+Program
+Step 1: Import Libraries
+
+======================== PAGE 61 OF 78 ========================
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+from tensorflow.keras.datasets import mnist
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Dense
+from tensorflow.keras.layers import Flatten
+from tensorflow.keras.layers import Reshape
+from tensorflow.keras.layers import LeakyReLU
+from tensorflow.keras.optimizers import Adam
+
+
+Step 2: Load MNIST Dataset
+(X_train, _), (_, _) = mnist.load_data()
+
+X_train = X_train.astype('float32')
+
+X_train = (X_train - 127.5) / 127.5
+
+X_train = X_train.reshape(
+  X_train.shape[0],
+  784
+)
+
+print(X_train.shape)
+
+
+Step 3: Build Generator
+def build_generator():
+
+  model = Sequential()
+
+  model.add(Dense(
+     256,
+     input_dim=100
+  ))
+
+  model.add(
+    LeakyReLU(alpha=0.2)
+  )
+
+  model.add(Dense(512))
+
+======================== PAGE 62 OF 78 ========================
+
+  model.add(
+    LeakyReLU(alpha=0.2)
+  )
+
+  model.add(Dense(1024))
+
+  model.add(
+    LeakyReLU(alpha=0.2)
+  )
+
+  model.add(
+    Dense(
+      784,
+      activation='tanh'
+    )
+  )
+
+  return model
+
+
+Step 4: Build Discriminator
+def build_discriminator():
+
+  model = Sequential()
+
+  model.add(
+    Dense(
+      512,
+      input_dim=784
+    )
+  )
+
+  model.add(
+    LeakyReLU(alpha=0.2)
+  )
+
+  model.add(Dense(256))
+
+  model.add(
+    LeakyReLU(alpha=0.2)
+  )
+
+======================== PAGE 63 OF 78 ========================
+
+  model.add(
+    Dense(
+      1,
+      activation='sigmoid'
+    )
+  )
+
+  model.compile(
+    loss='binary_crossentropy',
+    optimizer=Adam(0.0002),
+    metrics=['accuracy']
+  )
+
+  return model
+
+
+Step 5: Create GAN
+generator = build_generator()
+
+discriminator = build_discriminator()
+
+discriminator.trainable = False
+
+gan = Sequential([
+   generator,
+   discriminator
+])
+
+gan.compile(
+  loss='binary_crossentropy',
+  optimizer=Adam(0.0002)
+)
+
+
+Step 6: Training GAN
+epochs = 10000
+batch_size = 64
+
+for epoch in range(epochs):
+
+  idx = np.random.randint(
+
+======================== PAGE 64 OF 78 ========================
+
+    0,
+    X_train.shape[0],
+    batch_size
+)
+
+real_images = X_train[idx]
+
+noise = np.random.normal(
+  0,
+  1,
+  (batch_size,100)
+)
+
+fake_images = generator.predict(
+  noise,
+  verbose=0
+)
+
+d_loss_real = discriminator.train_on_batch(
+  real_images,
+  np.ones((batch_size,1))
+)
+
+d_loss_fake = discriminator.train_on_batch(
+  fake_images,
+  np.zeros((batch_size,1))
+)
+
+noise = np.random.normal(
+  0,
+  1,
+  (batch_size,100)
+)
+
+g_loss = gan.train_on_batch(
+  noise,
+  np.ones((batch_size,1))
+)
+
+if epoch % 1000 == 0:
+   print(
+
+======================== PAGE 65 OF 78 ========================
+
+         f"Epoch {epoch}, Generator Loss: {g_loss}"
+     )
+
+
+Step 7: Generate Digits
+noise = np.random.normal(
+  0,
+  1,
+  (10,100)
+)
+
+generated_images = generator.predict(
+  noise
+)
+
+generated_images = generated_images.reshape(
+  10,
+  28,
+  28
+)
+
+
+Step 8: Display Generated Images
+plt.figure(figsize=(10,4))
+
+for i in range(10):
+
+  plt.subplot(2,5,i+1)
+
+  plt.imshow(
+     generated_images[i],
+     cmap='gray'
+  )
+
+  plt.axis('off')
+
+plt.show()
+
+
+Expected Output
+Dataset Shape
+
+======================== PAGE 66 OF 78 ========================
+
+(60000, 784)
+Training Output
+Epoch 0
+Generator Loss: 0.71
+
+Epoch 1000
+Generator Loss: 0.52
+
+Epoch 5000
+Generator Loss: 0.34
+
+Epoch 9000
+Generator Loss: 0.20
+Generated Digits
+Randomly generated handwritten digits
+similar to MNIST dataset.
+
+
+Result
+A Generative Adversarial Network (GAN) was successfully implemented and
+trained on the MNIST dataset. The Generator learned to create realistic
+handwritten digit images, while the Discriminator learned to distinguish real
+and generated images. After training, the GAN generated synthetic digit images
+that closely resembled handwritten digits from the MNIST dataset.
+
+
+Questions
+   1. What is a GAN?
+   2. Who introduced GANs?
+   3. What are the two components of GAN?
+   4. What is the role of the Generator?
+   5. What is the role of the Discriminator?
+   6. Why is random noise used as input?
+   7. What is binary cross-entropy loss?
+   8. What is LeakyReLU?
+   9. Why is the output activation function tanh used?
+
+======================== PAGE 67 OF 78 ========================
+
+10.What is mode collapse in GANs?
+11.What are DCGANs?
+12.What are Conditional GANs?
+13.What are CycleGANs?
+14.What are GAN applications?
+15.What challenges are faced while training GANs?
+
+======================== PAGE 68 OF 78 ========================
+
+                                Practical No. 10
+   Design and Deploy a Deep Learning Model Using Flask or Streamlit
+
+
+Aim
+To design, train, and deploy a Deep Learning model using Flask or Streamlit
+for real-time predictions through a web interface.
+
+
+Objective
+   •   To understand deployment of Deep Learning models.
+   •   To train a neural network model.
+   •   To save the trained model.
+   •   To create a web application using Flask or Streamlit.
+   •   To deploy the model for user interaction and predictions.
+
+
+Theory
+Deep Learning Model Deployment
+Model deployment is the process of making a trained machine learning or deep
+learning model available for real-world use through web applications, APIs, or
+cloud platforms.
+Deployment Workflow
+
+======================== PAGE 69 OF 78 ========================
+
+[OCR TEXT FROM IMAGE-ONLY PAGE]
+DEPLOYMENT
+
+Training —
+(Machine Learning Aigorithm)
+
+Data
+
+User
+
+======================== PAGE 70 OF 78 ========================
+
+6
+Steps
+    1. Train Model
+    2. Save Model
+    3. Create Web Application
+    4. Load Saved Model
+    5. Accept User Input
+    6. Generate Prediction
+    7. Display Results
+
+
+Flask Framework
+Flask is a lightweight Python web framework used to build web applications
+and REST APIs.
+Advantages
+    •   Easy to Learn
+    •   Lightweight
+    •   Flexible
+    •   Suitable for ML Deployment
+Installation
+
+======================== PAGE 71 OF 78 ========================
+
+pip install flask
+
+
+Streamlit Framework
+Streamlit is an open-source framework used to build data science and machine
+learning web applications quickly.
+Advantages
+   •   Minimal Coding
+   •   Interactive UI
+   •   Fast Deployment
+   •   Visualization Support
+Installation
+pip install streamlit
+
+
+Software Requirements
+   •   Python 3.x
+   •   TensorFlow/Keras
+   •   Flask or Streamlit
+   •   NumPy
+   •   Pandas
+   •   Scikit-Learn
+
+
+Problem Statement
+Deploy a Handwritten Digit Recognition Model trained on the MNIST dataset.
+
+
+Algorithm
+   1. Load MNIST dataset.
+   2. Preprocess data.
+   3. Build Neural Network.
+   4. Train the model.
+
+======================== PAGE 72 OF 78 ========================
+
+   5. Save trained model.
+   6. Create Flask/Streamlit application.
+   7. Load saved model.
+   8. Accept user input.
+   9. Predict output.
+   10.Display prediction.
+
+
+Part A: Training the Deep Learning Model
+Step 1: Import Libraries
+import tensorflow as tf
+from tensorflow.keras.datasets import mnist
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Dense, Flatten
+
+
+Step 2: Load Dataset
+(X_train, y_train), (X_test, y_test) = mnist.load_data()
+
+X_train = X_train / 255.0
+X_test = X_test / 255.0
+
+
+Step 3: Build Model
+model = Sequential([
+   Flatten(input_shape=(28,28)),
+   Dense(128, activation='relu'),
+   Dense(64, activation='relu'),
+   Dense(10, activation='softmax')
+])
+
+
+Step 4: Compile Model
+model.compile(
+  optimizer='adam',
+  loss='sparse_categorical_crossentropy',
+  metrics=['accuracy']
+)
+
+======================== PAGE 73 OF 78 ========================
+
+Step 5: Train Model
+model.fit(
+  X_train,
+  y_train,
+  epochs=5
+)
+
+
+Step 6: Evaluate Model
+loss, accuracy = model.evaluate(
+   X_test,
+   y_test
+)
+
+print("Accuracy:", accuracy)
+
+
+Step 7: Save Model
+model.save("mnist_model.h5")
+
+print("Model Saved Successfully")
+
+
+Part B: Deployment Using Flask
+Project Structure
+Flask_Project/
+│
+├── app.py
+├── mnist_model.h5
+├── templates/
+│ └── index.html
+└── static/
+
+
+Flask Application (app.py)
+from flask import Flask
+from flask import render_template
+from flask import request
+
+======================== PAGE 74 OF 78 ========================
+
+import numpy as np
+import tensorflow as tf
+
+app = Flask(__name__)
+
+model = tf.keras.models.load_model(
+  "mnist_model.h5"
+)
+
+@app.route('/')
+def home():
+  return render_template('index.html')
+
+@app.route('/predict', methods=['POST'])
+def predict():
+
+  value = float(
+    request.form['input']
+  )
+
+  sample = np.full(
+    (1,28,28),
+    value/255.0
+  )
+
+  prediction = model.predict(
+    sample
+  )
+
+  result = np.argmax(
+     prediction
+  )
+
+  return render_template(
+     'index.html',
+     prediction=result
+  )
+
+if __name__ == "__main__":
+   app.run(debug=True)
+
+======================== PAGE 75 OF 78 ========================
+
+HTML Page (index.html)
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MNIST Predictor</title>
+</head>
+<body>
+
+<h2>MNIST Prediction App</h2>
+
+<form action="/predict"
+   method="post">
+
+<input type="text"
+    name="input"
+    placeholder="Enter Value">
+
+<button type="submit">
+Predict
+</button>
+
+</form>
+
+<h3>{{ prediction }}</h3>
+
+</body>
+</html>
+
+
+Run Flask Application
+python app.py
+Output
+Running on:
+http://127.0.0.1:5000
+
+
+Part C: Deployment Using Streamlit
+Streamlit Application
+app.py
+
+======================== PAGE 76 OF 78 ========================
+
+import streamlit as st
+import tensorflow as tf
+import numpy as np
+
+model = tf.keras.models.load_model(
+  "mnist_model.h5"
+)
+
+st.title(
+   "MNIST Digit Prediction App"
+)
+
+value = st.slider(
+  "Enter Pixel Value",
+  0,
+  255,
+  100
+)
+
+if st.button("Predict"):
+
+  sample = np.full(
+    (1,28,28),
+    value/255.0
+  )
+
+  prediction = model.predict(
+    sample
+  )
+
+  result = np.argmax(
+     prediction
+  )
+
+  st.success(
+     f"Predicted Digit: {result}"
+  )
+
+
+Run Streamlit Application
+streamlit run app.py
+
+======================== PAGE 77 OF 78 ========================
+
+Output
+Local URL:
+http://localhost:8501
+
+
+Expected Output
+Model Training
+Epoch 1/5
+Accuracy: 95%
+
+Epoch 5/5
+Accuracy: 98%
+Evaluation
+Test Accuracy:
+97.5%
+Flask Output
+Predicted Digit: 7
+Streamlit Output
+Predicted Digit: 7
+
+
+Deployment on Cloud
+The application can be deployed on:
+   •   GitHub
+   •   Streamlit Cloud
+   •   Heroku
+   •   AWS EC2
+   •   Google Cloud Platform (GCP)
+   •   Microsoft Azure
+
+
+Result
+A Deep Learning model was successfully designed, trained, and deployed using
+Flask and Streamlit frameworks. The deployed application allowed users to
+provide inputs and receive predictions through a web-based interface.
+
+======================== PAGE 78 OF 78 ========================
+
+Questions
+  1. What is model deployment?
+  2. What is Flask?
+  3. What is Streamlit?
+  4. Why is deployment important?
+  5. What is a REST API?
+  6. How is a trained model saved?
+  7. What is the purpose of model.load_model()?
+  8. Difference between Flask and Streamlit.
+  9. What are cloud deployment platforms?
+  10.What is inference in deep learning?
+  11.What is a web application?
+  12.Why is Streamlit popular in data science?
+  13.What is scalability in deployment?
+  14.What are the challenges in ML deployment?
+  15.What is MLOps?
